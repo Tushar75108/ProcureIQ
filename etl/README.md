@@ -4,7 +4,7 @@ The four final Extended JSON exports in [data/](../data/) support local analysis
 
 ## Reproduce from final exports
 
-Run from the procureiq directory:
+Run from the root of the ProcureIQ repository:
 
 ```bash
 python -m pip install -r requirements.txt

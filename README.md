@@ -72,10 +72,11 @@ The tested ESR compound index reduced documents examined from 13,160 to 20 (99.8
 
 ## Reproduce the analysis
 
-From the repository root:
+Clone the standalone repository and run:
 
 ```bash
-cd procureiq
+git clone https://github.com/Tushar75108/ProcureIQ.git
+cd ProcureIQ
 python -m pip install -r requirements.txt
 python etl/load_atlas.py
 python -m pytest tests
