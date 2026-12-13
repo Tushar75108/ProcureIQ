@@ -90,4 +90,4 @@ Historical awards are not revenue, disbursement, future tenders or win probabili
 
 ## Attribution
 
-Independent academic analysis of transformed World Bank public data; see [sources and licensing](documentation/DATA_SOURCES.md). AI-assisted query drafting, analysis and documentation are subject to student review. No credentials are included.
+Independent academic analysis of transformed World Bank public data; see [sources and licensing](documentation/DATA_SOURCES.md). No credentials are included.
